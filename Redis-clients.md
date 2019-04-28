@@ -35,3 +35,5 @@ It's unnecessary to configurate all the nodes's host as the arguments of JedisCl
 > 注意，这里的`seed_one_node, `seed_two_node 是pedis集群的种子节点。当然，你也可以填写其他节点。
 但是我们强烈推荐使用种子节点的IP作为初始化参数。同时，也没必要将所有的节点都配置在JedisCluster中。
 因为，JedisCluster在启动时，会向集群请求有节点。
+
+* 其次，就可以使用JedisCluster的API 访问集群了。
